@@ -1,16 +1,71 @@
-## Hi there 👋
+# Hi, I'm Eze Mathew 👋
 
-<!--
-**izdbryan/izdbryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Professional | Cybersecurity Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring cybersecurity professional currently building my technical knowledge and practical skills in information security, networking, Linux administration, and defensive security.
+
+I believe in continuous learning, hands-on practice, and documenting my progress as I develop towards a professional career in cybersecurity.
+
+---
+
+## 🔐 About Me
+
+- 🎓 Currently studying Cybersecurity.
+- 🛡️ Interested in information security and cybersecurity operations.
+- 💻 Learning Linux and Kali Linux.
+- 🌐 Developing my understanding of computer networking.
+- 🐍 Exploring Python programming for cybersecurity.
+- 📚 Documenting my learning journey and practical exercises.
+- 🎯 Working towards becoming a competent cybersecurity professional.
+
+---
+
+## 🛠️ Technologies & Tools I'm Learning
+
+| Category | Technologies |
+|---|---|
+| Operating Systems | Linux, Kali Linux, Windows |
+| Networking | TCP/IP, DNS, IP Addressing |
+| Programming | Python |
+| Security Tools | Wireshark, Nmap |
+| Version Control | Git, GitHub |
+
+---
+
+## 📖 Current Learning Focus
+
+1. Computer Fundamentals
+2. Networking Fundamentals
+3. Linux Administration
+4. Cybersecurity Fundamentals
+5. Python Programming
+6. Security Operations (SOC)
+7. Ethical Hacking
+8. Digital Forensics
+
+---
+
+## 📂 My Projects
+
+🔹 [Cybersecurity Learning Portfolio](https://github.com/izdbryan/cybersecurity-learning-portfolio)
+
+A growing collection of my cybersecurity notes, technical documentation, practical exercises, and projects.
+
+---
+
+## 🎯 Career Objective
+
+My objective is to develop strong cybersecurity fundamentals, gain practical experience, and progressively build the technical competence required to contribute to the cybersecurity industry.
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: [@izdbryan](https://github.com/izdbryan)
+- Location: Nigeria
+
+---
+
+### Learning. Building. Securing. 🔐
